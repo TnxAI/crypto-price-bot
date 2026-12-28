@@ -1,12 +1,12 @@
 1 Ton = 0.71 USDT
-1 BTC = 49,014 USDT
-1 TRX = 0.286340 USDT
-1 XRP = 0.79 USDT
-1 ADA = 0.122866 USDT
-1 XAU = 3,613 USDT
+1 BTC = 48,341 USDT
+1 TRX = 0.285313 USDT
+1 XRP = 0.78 USDT
+1 ADA = 0.123860 USDT
+1 XAU = 3,588 USDT
 1g Gold 18K = ناموجود Toman
 1 USDT = ناموجود Toman
 
-دوشنبه 7 دی 1405 - 03:04
+دوشنبه 7 دی 1405 - 08:57
 
 📢 Channel ID: @Dollar_Alert
